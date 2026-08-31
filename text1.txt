@@ -1,4 +1,5 @@
 hello world
 changes made in gitlab directlly
+new line added
 
 changes made in vs code and pushed to gitlab
